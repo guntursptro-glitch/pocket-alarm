@@ -1,17 +1,16 @@
-# alarm_saku
+# Pocket Alarm
 
-A new Flutter project.
+Anti-theft pocket alarm built with Flutter (Dart). Tested on Android.
 
-## Getting Started
+## How it works
+1. Tap **AKTIFKAN** and put the phone in your pocket within 7 seconds.
+2. If the light sensor detects light and the accelerometer detects movement, a 3-second countdown starts.
+3. If the correct PIN is not entered, the alarm sounds.
 
-This project is a starting point for a Flutter application.
+## Packages
+light, sensors_plus, audioplayers, wakelock_plus
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Limitations
+- The app must stay open with the screen on.
+- Detection is unreliable in dark places.
+- The PIN is hardcoded (prototype).
